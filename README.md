@@ -32,10 +32,10 @@ This function provides comprehensive weather-related data in a single JSON paylo
 
 ## BunnyCDN
 
-#### [Bunny Edge Server Ip Listing](https://bunny-edge-server-list.aaronburt.co.uk)
+#### [Bunny Edge Server Ip Listing](https://server-list.bunny.aaronburt.co.uk)
 
 This function lists all currently active BunnyCDN edge server IP addresses and is displayed as a JavaScript array.
 
-#### [Bunny Billing Json](https://bunny-billing-json.aaronburt.co.uk/)
+#### [Bunny Billing Json](https://billing.bunny.aaronburt.co.uk)
 
 This function returns all the JSON data from Bunny Billing. The result is aggressively cached, and you need to provide a ?key= query from [here](https://panel.bunny.net/account)
