@@ -10,14 +10,7 @@
 
 I've been writing Java plugins for [Babblebot](https://github.com/babblebot-server). Creating useful ones that are currently in progress. I have already made several plugins, and there are more in development buts its matter of waiting for Ben to finish the main codebase before i can fully flesh them out. 
 
-## API
-
-I needed a service that could perform server-side functions like authentication and external API requests with restricted user access. ApiAB fulfills this requirement by running a serverless environment with V8 Chrome code. To minimize cold starts, it uses a lean container (Stripped back Alpine Linux) and an aggressive caching layer to reduce origin contacts.
-
-### V4
-V4 offers significant performance improvements, reducing cold starts and refreshing data much faster.
-
-### Public free endpoints -- Please don't abuse them or i will need to remove them. 
+### Public free endpoints -- Please don't abuse them or i will need to remove them.
 
 #### [Wallpaper](https://wallpaper.function.aaronburt.co.uk/)
 This endpoint retrieves the latest Wallpaper of the day from Bing and allows embedding for private non-commercial use only.
