@@ -4,13 +4,7 @@
 - 📫 How to reach me: email@aaronburt.co.uk
 
 
-
-
-# Babblebot Plugins
-
-I've been writing Java plugins for [Babblebot](https://github.com/babblebot-server). Creating useful ones that are currently in progress. I have already made several plugins, and there are more in development buts its matter of waiting for Ben to finish the main codebase before i can fully flesh them out. 
-
-### Public free endpoints -- Please don't abuse them or i will need to remove them.
+# Public free endpoints -- Please don't abuse them or i will need to remove them.
 
 #### [Wallpaper](https://wallpaper.function.aaronburt.co.uk/)
 This endpoint retrieves the latest Wallpaper of the day from Bing and allows embedding for private non-commercial use only.
@@ -20,7 +14,7 @@ This endpoint displays the image from the wallpaper API, which can be embedded i
 
 ![image info](https://wallpaper.function.aaronburt.co.uk/youcanwritebasicallyanythinghere)
 
-#### [Weather](https://weather.function.aaronburt.co.uk/?city=london)
+#### [Weather](https://weather.function.aaronburt.co.uk/?city=london) [Offline ATM]
 This function provides comprehensive weather-related data in a single JSON payload. All responses are cached for an 1 hour.
 
 ## BunnyCDN
@@ -32,3 +26,7 @@ This function lists all currently active BunnyCDN edge server IP addresses and i
 #### [Bunny Billing Json](https://billing.bunny.aaronburt.co.uk)
 
 This function returns all the JSON data from Bunny Billing. The result is aggressively cached, and you need to provide a ?key= query from [here](https://panel.bunny.net/account)
+
+# Babblebot Plugins
+
+I've been writing Java plugins for [Babblebot](https://github.com/babblebot-server). Creating useful ones that are currently in progress. I have already made several plugins, and there are more in development buts its matter of waiting for Ben to finish the main codebase before i can fully flesh them out. 
