@@ -14,9 +14,6 @@ This endpoint displays the image from the wallpaper API, which can be embedded i
 
 ![image info](https://wallpaper.function.aaronburt.co.uk/youcanwritebasicallyanythinghere)
 
-#### [Weather](https://weather.function.aaronburt.co.uk/?city=london) [Offline ATM]
-This function provides comprehensive weather-related data in a single JSON payload. All responses are cached for an 1 hour.
-
 ## BunnyCDN
 
 #### [Bunny Edge Server Ip Listing](https://server-list.bunny.aaronburt.co.uk)
