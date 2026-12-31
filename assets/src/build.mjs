@@ -42,9 +42,8 @@ const communities = [
 
 const headings = {
   'selected-work': 'Selected work',
-  'everything-else': 'Everything else',
-  'open-source': 'Open source',
   'how-i-work-with-ai': 'How I work with AI',
+  'open-source': 'Open source',
 };
 
 // Colours from the website's stylesheet.

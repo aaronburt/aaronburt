@@ -17,16 +17,11 @@ I'm **Aaron Burt**, a software developer who makes self-hosted services, Home As
 <a href="https://aaronburt.co.uk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/more.webp"><img src="assets/light/more.webp" width="412" alt="More on my website, aaronburt.co.uk"></picture></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/everything-else.webp"><img src="assets/light/everything-else.webp" width="233" alt="Everything else"></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/how-i-work-with-ai.webp"><img src="assets/light/how-i-work-with-ai.webp" width="294" alt="How I work with AI"></picture></h2>
 
-<table>
-<tr><td><a href="https://github.com/aaronburt/netscan"><b>NetScan</b></a></td><td>An internet stability monitor that catches micro-drops and finds the fault.</td></tr>
-<tr><td><a href="https://github.com/aaronburt/gmail-oauth-reader-ha"><b>Gmail OAuth Reader</b></a></td><td>A Home Assistant integration that pulls delivery PINs and 2FA codes from Gmail.</td></tr>
-<tr><td><a href="https://github.com/aaronburt/opencode-ha"><b>OpenCode for HA</b></a></td><td>Use OpenCode Go models as Home Assistant voice and chat assistants.</td></tr>
-<tr><td><a href="https://github.com/aaronburt/traefik-webui"><b>traefik-webui</b></a></td><td>Monitor Traefik and edit its config safely, with diffs and rollback.</td></tr>
-<tr><td><a href="https://github.com/aaronburt/ipdb"><b>ipdb</b></a></td><td>Per-country IP lists for allowlists and geoblocking, updated automatically.</td></tr>
-<tr><td><a href="https://github.com/aaronburt/steam-spending-analyser"><b>Steam Spending Analyser</b></a></td><td>Turns your Steam purchase history into charts, entirely in the browser.</td></tr>
-</table>
+> **I embrace AI-assisted development. I also believe you have to know the foundations to use it well.**
+>
+> Understanding how software actually works is what lets you steer AI instead of just accepting what it gives you. The best results come from collaboration: a developer who knows the fundamentals, working with AI to build services that are **good**, **secure** and **expandable**.
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/open-source.webp"><img src="assets/light/open-source.webp" width="191" alt="Open source"></picture></h2>
 
@@ -37,9 +32,3 @@ Communities I've contributed to.
 <a href="https://github.com/PreMiD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/premid.webp"><img src="assets/light/premid.webp" width="272" alt="PreMiD. Shows what you're doing on the web in your Discord status."></picture></a>
 <a href="https://github.com/babblebot-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/babblebot.webp"><img src="assets/light/babblebot.webp" width="272" alt="Babblebot. A Java-powered utility bot for Discord."></picture></a>
 </p>
-
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/how-i-work-with-ai.webp"><img src="assets/light/how-i-work-with-ai.webp" width="294" alt="How I work with AI"></picture></h2>
-
-> **I embrace AI-assisted development, and I believe you have to know the foundations to use it well.**
->
-> Understanding how software actually works is what lets you steer AI instead of just accepting what it gives you. I work with it to build services that are **good**, **secure** and **expandable**.
