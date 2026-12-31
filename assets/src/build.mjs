@@ -18,18 +18,18 @@ const fontDir = process.argv[2];
 if (!fontDir) throw new Error('Usage: node assets/src/build.mjs path/to/fonts');
 
 const projects = [
-  { id: 'shellport', kicker: 'Self-hosted · Web', title: 'Shellport', tags: ['TypeScript', 'SSH', '2FA'],
-    text: 'A browser-based SSH client, like PuTTY on a web server. Sign in with GitHub, confirm with an authenticator code, and open a terminal on the hosts an admin has set up.' },
-  { id: 'sharedroid', kicker: 'Android · Kotlin', title: 'ShareDroid', tags: ['Kotlin', 'Compose', 'S3'],
-    text: 'ShareX-style uploads for Android. Share a file from any app and the link lands on your clipboard. No servers, accounts, analytics or ads.' },
-  { id: 'rtsp', kicker: 'Android', title: 'RTSP', tags: ['Android', 'RTSP'],
-    text: 'A fast, private Android viewer for your own RTSP cameras, with a camera list, live view and multiview.' },
-  { id: 'satellite', kicker: 'Windows · Android', title: 'Satellite', tags: ['MQTT', 'Home Assistant', 'Kotlin'],
-    text: 'Turn your devices into Home Assistant sensors and controls over MQTT. A Windows app and a Kotlin Android companion.' },
   { id: 'tether', kicker: 'Windows · Android', title: 'Tether', tags: ['Rust', 'Kotlin', 'E2EE'],
     text: "Your Android phone on your Windows PC. See its notifications and calls, find it when it's lost, and view its screen. End-to-end encrypted, through a relay you host." },
   { id: 'snapline', kicker: 'Windows', title: 'Snapline', tags: ['Rust', 'FFmpeg', 'S3'],
     text: 'A lean tray app for screenshots and screen recordings. Capture, annotate, upload to your own storage and copy the link. No account or telemetry.' },
+  { id: 'sharedroid', kicker: 'Android · Kotlin', title: 'ShareDroid', tags: ['Kotlin', 'Compose', 'S3'],
+    text: 'ShareX-style uploads for Android. Share a file from any app and the link lands on your clipboard. No servers, accounts, analytics or ads.' },
+  { id: 'shellport', kicker: 'Self-hosted · Web', title: 'Shellport', tags: ['TypeScript', 'SSH', '2FA'],
+    text: 'A browser-based SSH client, like PuTTY on a web server. Sign in with GitHub, confirm with an authenticator code, and open a terminal on the hosts an admin has set up.' },
+  { id: 'rtsp', kicker: 'Android', title: 'RTSP', tags: ['Android', 'RTSP'],
+    text: 'A fast, private Android viewer for your own RTSP cameras, with a camera list, live view and multiview.' },
+  { id: 'satellite', kicker: 'Windows · Android', title: 'Satellite', tags: ['MQTT', 'Home Assistant', 'Kotlin'],
+    text: 'Turn your devices into Home Assistant sensors and controls over MQTT. A Windows app and a Kotlin Android companion.' },
   { id: 'traefik-manager', kicker: 'Self-hosted · Web', title: 'Traefik Manager', tags: ['Go', 'Traefik', 'Docker'],
     text: 'A web control panel for Traefik. See how requests reach your services, edit routes without touching YAML, and review every change before it applies.' },
 ];
